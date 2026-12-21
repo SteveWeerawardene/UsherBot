@@ -179,7 +179,7 @@ Ensure the award tray is **empty** at power-on (auto-tare runs non-blocking at b
 
 ---
 
-## Repository Structure (Suggested)
+## Structure (Suggested)
 
 ```text
 UsherBot_v3/
