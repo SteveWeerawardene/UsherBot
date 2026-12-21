@@ -2,7 +2,7 @@
 
 **Developed by Path Finders | NSBM Green University**
 
-UsherBot is a 4-foot-tall, 15 kg autonomous stage usher robot engineered to welcome VIPs, carry award trays, follow stage lines, avoid obstacles, and be monitored/controlled wirelessly from a smartphone dashboard and an onboard TFT touchscreen.
+UsherBot is a 4-foot-tall, 15 kg autonomous stage usher robot designed to carry award trays, follow stage lines, avoid obstacles, and be monitored/controlled wirelessly from a smartphone dashboard and an onboard TFT touchscreen.
 
 > **Current Release Note:** This repository contains the dual-ESP32 firmware (**ESP-MAIN** and **ESP-AUX**) using the `0xA7` ESP-NOW protocol. **ESP-CAM** vision integration and battery-voltage divider monitoring have been omitted from this release and are planned for a future update.
 
@@ -179,20 +179,18 @@ Ensure the award tray is **empty** at power-on (auto-tare runs non-blocking at b
 
 ---
 
-## Structure (Suggested)
+## Repository Structure
 
 ```text
-UsherBot_v3/
-├── ESP-MAIN/
-│   └── ESP-MAIN.ino
-├── ESP-AUX/
-│   ├── ESP-AUX.ino
+UsherBot/
+├── UsherBot_v3-ESP-MAIN/
+│   └── UsherBot_v3-ESP-MAIN.ino
+├── UsherBot_v3-ESP-AUX/
+│   ├── UsherBot_v3-ESP-AUX.ino
 │   └── data/
 │       ├── index.html
 │       ├── LeagueGothic-Regular.woff2
 │       └── Poppins-SemiBold.woff2
-├── SD_Card_Assets/
-│   └── NSBM_TFT.png
 └── README.md
 ```
 
